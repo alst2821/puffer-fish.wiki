@@ -1,1 +1,1 @@
-`nix conf 2023 (Darmstadt) https://media.ccc.de/c/nixcon2023`_
+`nix conf 2023 (Darmstadt) <https://media.ccc.de/c/nixcon2023>`_
